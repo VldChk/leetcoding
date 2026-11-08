@@ -82,25 +82,25 @@ practice files; see `CLAUDE.md` for that.
 | backtrace        |    0 |      1 |    0 |     1 |
 | bst              |    0 |      1 |    0 |     1 |
 | c++              |    2 |      1 |    0 |     3 |
-| codeforces       |    — |      — |    — |    38 |
-| design           |    0 |     12 |    3 |    15 |
+| codeforces       |    — |      — |    — |    61 |
+| design           |    1 |     12 |    3 |    16 |
 | dp               |    1 |      9 |    2 |    12 |
 | graphs           |    0 |      1 |    1 |     2 |
 | greedy           |    2 |      6 |    1 |     9 |
 | heaps            |    1 |      1 |    1 |     3 |
 | linked_lists     |    1 |      1 |    0 |     2 |
-| math             |    1 |      0 |    0 |     1 |
+| math             |    1 |      1 |    0 |     2 |
 | stacks           |    0 |      3 |    1 |     4 |
 | strings          |    5 |     15 |    1 |    21 |
 | trees            |    2 |      1 |    0 |     3 |
 | two_pointets     |    5 |     13 |    1 |    19 |
-| **TOTAL**        | **25** | **85** | **12** | **160** |
+| **TOTAL**        | **26** | **86** | **12** | **185** |
 
-- 160 solution files covering 153 distinct problems (6 problems have an
+- 185 solution files covering 178 distinct problems (6 problems have an
   alternate solution under a different name — usually a faster/cleaner
   re-derivation: LC 1, LC 15, LC 146, LC 238, LC 1208, CF 2233B; LC 146
   has three variants — two Python and one C++).
-- 120 LeetCode, 2 HackerRank, 38 Codeforces.
+- 122 LeetCode, 2 HackerRank, 61 Codeforces.
 - HackerRank entries are listed as "Medium" for stats purposes
   (HackerRank uses its own tagging; both included here are listed
   Medium on the platform).
@@ -117,8 +117,14 @@ docstring.
 
 | #  | Round                                               | Date       | Rank  | Solved | Δ rating | Rating after |
 |---:|-----------------------------------------------------|------------|------:|-------:|---------:|-------------:|
-|  8 | Round 1123 (Div. 2)                                 | 2026-09-25 |  6667 |      3 |      −34 |         1242 |
-|  7 | Round 1122 (Div. 3)                                 | 2026-09-21 |  4808 |      4 |       −1 |         1276 |
+| 14 | Round 1132 (Div. 2)                                 | 2026-11-06 |  1339 |      5 |      +61 |         1445 |
+| 13 | Educational Round 196 (rated Div. 2)                | 2026-11-04 |  1834 |      4 |      +51 |         1384 |
+| 12 | Round 1130 (Div. 2)                                 | 2026-10-26 |  3469 |      3 |      −10 |         1333 |
+| 11 | Educational Round 195 (rated Div. 2)                | 2026-10-14 |  3090 |      4 |      +17 |         1343 |
+| 10 | Round 1127 (Div. 2)                                 | 2026-10-11 |  1254 |      3 |      +38 |         1326 |
+|  9 | Round 1125 (Div. 3)                                 | 2026-10-07 |  2964 |      4 |      +36 |         1288 |
+|  8 | Round 1123 (Div. 2)                                 | 2026-09-25 |  6304 |      3 |      −31 |         1252 |
+|  7 | Round 1122 (Div. 3)                                 | 2026-09-21 |  4625 |      4 |       +6 |         1283 |
 |  6 | Educational Round 194 (rated Div. 2)                | 2026-09-08 |  5032 |      3 |      +45 |         1277 |
 |  5 | Round 1117 (Div. 2)                                 | 2026-08-17 |  4430 |      3 |     +109 |         1232 |
 |  4 | Round 1112 (Div. 2)                                 | 2026-07-26 |  8728 |      2 |      +57 |         1123 |
@@ -126,7 +132,7 @@ docstring.
 |  2 | Round 1103 (Div. 3)                                 | 2026-06-12 | 10894 |      3 |     +265 |          761 |
 |  1 | Educational Round 191 (rated Div. 2)                | 2026-06-09 |  4484 |      3 |     +496 |          496 |
 
-Reached **Pupil** (1200+) at Round 1117.
+Reached **Pupil** (1200+) at Round 1117 and **Specialist** (1400+) at Round 1132.
 
 ## Problem index
 
@@ -178,6 +184,7 @@ Reached **Pupil** (1200+) at Round 1117.
 - CF 1283C — [Friends and Gifts](https://codeforces.com/problemset/problem/1283/C) — `codeforces/1283c.py`
 - CF 1352B — [Same Parity Summands](https://codeforces.com/problemset/problem/1352/B) — `codeforces/1352B.py`
 - CF 1355B — [Young Explorers](https://codeforces.com/problemset/problem/1355/B) — `codeforces/1355b.py`
+- CF 1369B — [AccurateLee](https://codeforces.com/problemset/problem/1369/B) — `codeforces/1369b.py`
 - CF 1374D — [Zero Remainder Array](https://codeforces.com/problemset/problem/1374/D) — `codeforces/1374d.py`
 - CF 1497B — [M-arrays](https://codeforces.com/problemset/problem/1497/B) — `codeforces/1497b.py`
 - CF 1512C — [A-B Palindrome](https://codeforces.com/problemset/problem/1512/C) — `codeforces/1512C.py`
@@ -211,6 +218,28 @@ Reached **Pupil** (1200+) at Round 1117.
 - CF 2267A — [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) (Round 1123, Div. 2) — `codeforces/1123_div2/2267a.py`
 - CF 2267B — [Fashionable Array](https://codeforces.com/contest/2267/problem/B) (Round 1123, Div. 2) — `codeforces/1123_div2/2267b.py`
 - CF 2267C — [GCD Treasury](https://codeforces.com/contest/2267/problem/C) (Round 1123, Div. 2) — `codeforces/1123_div2/2267c.py`
+- CF 2272A — [Maximize One MEX](https://codeforces.com/contest/2272/problem/A) (Round 1130, Div. 2) — `codeforces/1130_div2/2272a.py`
+- CF 2272B — [Frogs Jump](https://codeforces.com/contest/2272/problem/B) (Round 1130, Div. 2) — `codeforces/1130_div2/2272b.py`
+- CF 2272C — [Yet Another Black Cell Problem](https://codeforces.com/contest/2272/problem/C) (Round 1130, Div. 2) — `codeforces/1130_div2/2272c.py`
+- CF 2274A — [The Projections of Paco](https://codeforces.com/contest/2274/problem/A) (Round 1127, Div. 2) — `codeforces/1127_div2/2274a.py`
+- CF 2274B — [Prefix](https://codeforces.com/contest/2274/problem/B) (Round 1127, Div. 2) — `codeforces/1127_div2/2274b.py`
+- CF 2275A — [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) (Round 1125, Div. 3) — `codeforces/1125_div3/2275a.py`
+- CF 2275B — [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) (Round 1125, Div. 3) — `codeforces/1125_div3/2275b.py`
+- CF 2275C — [Unrequited Love](https://codeforces.com/contest/2275/problem/C) (Round 1125, Div. 3) — `codeforces/1125_div3/2275c.py`
+- CF 2275D — [Precision Alignment](https://codeforces.com/contest/2275/problem/D) (Round 1125, Div. 3) — `codeforces/1125_div3/2275d.py`
+- CF 2276A — [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) (Educational Round 195) — `codeforces/educative_195/2276a.py`
+- CF 2276B — [Replace and Compress](https://codeforces.com/contest/2276/problem/B) (Educational Round 195) — `codeforces/educative_195/2276b.py`
+- CF 2276C — [Subarrays](https://codeforces.com/contest/2276/problem/C) (Educational Round 195) — `codeforces/educative_195/2276c.py`
+- CF 2276D — [Caveman](https://codeforces.com/contest/2276/problem/D) (Educational Round 195) — `codeforces/educative_195/2276d.py`
+- CF 2283A — [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) (Educational Round 196) — `codeforces/educative_196/2283a.py`
+- CF 2283B — [Rhythmic String](https://codeforces.com/contest/2283/problem/B) (Educational Round 196) — `codeforces/educative_196/2283b.py`
+- CF 2283C — [Big XOR](https://codeforces.com/contest/2283/problem/C) (Educational Round 196) — `codeforces/educative_196/2283c.py`
+- CF 2283D — [Black, Gray and White](https://codeforces.com/contest/2283/problem/D) (Educational Round 196) — `codeforces/educative_196/2283d.py`
+- CF 2284A1 — [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) (Round 1132, Div. 2) — `codeforces/1132_div2/2284a_1.py`
+- CF 2284A2 — [15K4JR3B (Hard Version)](https://codeforces.com/contest/2284/problem/A2) (Round 1132, Div. 2) — `codeforces/1132_div2/2284a_2.py`
+- CF 2284B — [Introduction to the Niche Internet](https://codeforces.com/contest/2284/problem/B) (Round 1132, Div. 2) — `codeforces/1132_div2/2284b.py`
+- CF 2284C1 — [Disgusting + GCD (Constructive Version)](https://codeforces.com/contest/2284/problem/C1) (Round 1132, Div. 2) — `codeforces/1132_div2/2284c_1.py`
+- CF 2284C2 — [Disgusting + GCD (Checker Version)](https://codeforces.com/contest/2284/problem/C2) (Round 1132, Div. 2) — `codeforces/1132_div2/2284c_2.py`
 
 ### Design
 
@@ -218,6 +247,7 @@ Reached **Pupil** (1200+) at Round 1117.
 - LC 155 — [Min Stack](https://leetcode.com/problems/min-stack/) (Medium) — `design/min_stack.py`
 - LC 208 — [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) (Medium) — `design/trie.py`
 - LC 295 — [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) (Hard) — `design/median_of_stream.py`
+- LC 346 — [Moving Average from Data Stream](https://leetcode.com/problems/moving-average-from-data-stream/) (Easy, Premium) — `design/moving_averages.py`
 - LC 380 — [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) (Medium) — `design/random_set.py`
 - LC 381 — [Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) (Hard) — `design/random_set_duplicate.py`
 - LC 480 — [Sliding Window Median](https://leetcode.com/problems/sliding-window-median/) (Hard) — `design/sliding_window_median.py`
@@ -274,6 +304,7 @@ Reached **Pupil** (1200+) at Round 1117.
 
 ### Math
 
+- LC 204 — [Count Primes](https://leetcode.com/problems/count-primes/) (Medium) — `math/count_primes.py`
 - LC 258 — [Add Digits](https://leetcode.com/problems/add-digits/) (Easy) — `math/add_digits.py`
 
 ### Stacks

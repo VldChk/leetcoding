@@ -38,7 +38,7 @@ Each task lives in its own self-contained file under a topic directory
    asserts taken from the problem's own published sample cases, so you
    can run a single file and immediately see "all tests passed".
 
-HackerRank files (`hr_*.py`) and Codeforces files (`codeforces/*.py`)
+HackerRank files (`hr_*.py`) and Codeforces files (`codeforces/**/*.py`)
 keep the platform-specific I/O harness (stdin/`OUTPUT_PATH`) intact. The
 newer Codeforces files read stdin once and branch on it, so running the
 file bare executes the asserts and exits 0, while piping the judge input
@@ -82,7 +82,7 @@ practice files; see `CLAUDE.md` for that.
 | backtrace        |    0 |      1 |    0 |     1 |
 | bst              |    0 |      1 |    0 |     1 |
 | c++              |    2 |      1 |    0 |     3 |
-| codeforces       |    — |      — |    — |    61 |
+| codeforces       |    — |      — |    — |    71 |
 | design           |    1 |     12 |    3 |    16 |
 | dp               |    1 |      9 |    2 |    12 |
 | graphs           |    0 |      1 |    1 |     2 |
@@ -94,13 +94,13 @@ practice files; see `CLAUDE.md` for that.
 | strings          |    5 |     15 |    1 |    21 |
 | trees            |    2 |      1 |    0 |     3 |
 | two_pointets     |    5 |     13 |    1 |    19 |
-| **TOTAL**        | **26** | **86** | **12** | **185** |
+| **TOTAL**        | **26** | **86** | **12** | **195** |
 
-- 185 solution files covering 178 distinct problems (6 problems have an
+- 195 solution files covering 188 distinct problems (6 problems have an
   alternate solution under a different name — usually a faster/cleaner
   re-derivation: LC 1, LC 15, LC 146, LC 238, LC 1208, CF 2233B; LC 146
   has three variants — two Python and one C++).
-- 122 LeetCode, 2 HackerRank, 61 Codeforces.
+- 122 LeetCode, 2 HackerRank, 71 Codeforces.
 - HackerRank entries are listed as "Medium" for stats purposes
   (HackerRank uses its own tagging; both included here are listed
   Medium on the platform).
@@ -180,17 +180,22 @@ Reached **Pupil** (1200+) at Round 1117 and **Specialist** (1400+) at Round 1132
 
 ### Codeforces
 
-- CF 731B — [Coupons and Discounts](https://codeforces.com/problemset/problem/731/B) — `codeforces/731b.py`
-- CF 1283C — [Friends and Gifts](https://codeforces.com/problemset/problem/1283/C) — `codeforces/1283c.py`
-- CF 1352B — [Same Parity Summands](https://codeforces.com/problemset/problem/1352/B) — `codeforces/1352B.py`
-- CF 1355B — [Young Explorers](https://codeforces.com/problemset/problem/1355/B) — `codeforces/1355b.py`
-- CF 1369B — [AccurateLee](https://codeforces.com/problemset/problem/1369/B) — `codeforces/1369b.py`
-- CF 1374D — [Zero Remainder Array](https://codeforces.com/problemset/problem/1374/D) — `codeforces/1374d.py`
-- CF 1497B — [M-arrays](https://codeforces.com/problemset/problem/1497/B) — `codeforces/1497b.py`
-- CF 1512C — [A-B Palindrome](https://codeforces.com/problemset/problem/1512/C) — `codeforces/1512C.py`
-- CF 1539C — [Stable Groups](https://codeforces.com/problemset/problem/1539/C) — `codeforces/1539c.py`
-- CF 1703E — [Mirror Grid](https://codeforces.com/problemset/problem/1703/E) — `codeforces/1703e.py`
-- CF 2143B — [Discounts](https://codeforces.com/problemset/problem/2143/B) — `codeforces/2143b.py`
+- CF 230B — [T-primes](https://codeforces.com/problemset/problem/230/B) — `codeforces/unrated/230b.py`
+- CF 731B — [Coupons and Discounts](https://codeforces.com/problemset/problem/731/B) — `codeforces/unrated/731b.py`
+- CF 1283C — [Friends and Gifts](https://codeforces.com/problemset/problem/1283/C) — `codeforces/unrated/1283c.py`
+- CF 1352B — [Same Parity Summands](https://codeforces.com/problemset/problem/1352/B) — `codeforces/unrated/1352B.py`
+- CF 1355B — [Young Explorers](https://codeforces.com/problemset/problem/1355/B) — `codeforces/unrated/1355b.py`
+- CF 1369B — [AccurateLee](https://codeforces.com/problemset/problem/1369/B) — `codeforces/unrated/1369b.py`
+- CF 1369C — [RationalLee](https://codeforces.com/problemset/problem/1369/C) — `codeforces/unrated/1369c.py`
+- CF 1374D — [Zero Remainder Array](https://codeforces.com/problemset/problem/1374/D) — `codeforces/unrated/1374d.py`
+- CF 1454D — [Number into Sequence](https://codeforces.com/problemset/problem/1454/D) — `codeforces/unrated/1454d.py`
+- CF 1497B — [M-arrays](https://codeforces.com/problemset/problem/1497/B) — `codeforces/unrated/1497b.py`
+- CF 1512C — [A-B Palindrome](https://codeforces.com/problemset/problem/1512/C) — `codeforces/unrated/1512C.py`
+- CF 1539C — [Stable Groups](https://codeforces.com/problemset/problem/1539/C) — `codeforces/unrated/1539c.py`
+- CF 1593D1 — [All are Same](https://codeforces.com/problemset/problem/1593/D1) — `codeforces/unrated/1593d_1.py`
+- CF 1618C — [Paint the Array](https://codeforces.com/problemset/problem/1618/C) — `codeforces/unrated/1618c.py`
+- CF 1703E — [Mirror Grid](https://codeforces.com/problemset/problem/1703/E) — `codeforces/unrated/1703e.py`
+- CF 2143B — [Discounts](https://codeforces.com/problemset/problem/2143/B) — `codeforces/unrated/2143b.py`
 - CF 2233A — [AI Project Development](https://codeforces.com/contest/2233/problem/A) (Educational Round 191) — `codeforces/educational_191/2233a.py`
 - CF 2233B — [Different Distances](https://codeforces.com/contest/2233/problem/B) (Educational Round 191) — `codeforces/educational_191/2233b.py`, `codeforces/educational_191/2233b_random.py`
 - CF 2233C — [Cost of a Bracket Sequence](https://codeforces.com/contest/2233/problem/C) (Educational Round 191) — `codeforces/educational_191/2233c.py`
@@ -231,6 +236,11 @@ Reached **Pupil** (1200+) at Round 1117 and **Specialist** (1400+) at Round 1132
 - CF 2276B — [Replace and Compress](https://codeforces.com/contest/2276/problem/B) (Educational Round 195) — `codeforces/educative_195/2276b.py`
 - CF 2276C — [Subarrays](https://codeforces.com/contest/2276/problem/C) (Educational Round 195) — `codeforces/educative_195/2276c.py`
 - CF 2276D — [Caveman](https://codeforces.com/contest/2276/problem/D) (Educational Round 195) — `codeforces/educative_195/2276d.py`
+- CF 2278A — [Fraction and Six](https://codeforces.com/contest/2278/problem/A) (Round 1131, Div. 3, virtual) — `codeforces/unrated/1131_div3/2278a.py`
+- CF 2278B — [Stakes and Shapes](https://codeforces.com/contest/2278/problem/B) (Round 1131, Div. 3, virtual) — `codeforces/unrated/1131_div3/2278b.py`
+- CF 2278C — [Math and Physics](https://codeforces.com/contest/2278/problem/C) (Round 1131, Div. 3, virtual) — `codeforces/unrated/1131_div3/2278c.py`
+- CF 2278D — [Lock and Unlock](https://codeforces.com/contest/2278/problem/D) (Round 1131, Div. 3, virtual) — `codeforces/unrated/1131_div3/2278d.py`
+- CF 2278E — [Swap and Negate](https://codeforces.com/contest/2278/problem/E) (Round 1131, Div. 3, virtual, upsolved) — `codeforces/unrated/1131_div3/2278e.py`
 - CF 2283A — [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) (Educational Round 196) — `codeforces/educative_196/2283a.py`
 - CF 2283B — [Rhythmic String](https://codeforces.com/contest/2283/problem/B) (Educational Round 196) — `codeforces/educative_196/2283b.py`
 - CF 2283C — [Big XOR](https://codeforces.com/contest/2283/problem/C) (Educational Round 196) — `codeforces/educative_196/2283c.py`

@@ -168,3 +168,7 @@ if __name__ == "__main__":
 
     rest_part_two = solve_part_two(utils)
     print(rest_part_two)
+
+    with open("day7.output", "w") as f:
+        f.write(f"{rest_part_one}\n")
+        f.write(f"{rest_part_two}\n")

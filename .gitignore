@@ -122,3 +122,7 @@ custom/
 .pyre/
 
 *hw.py
+
+# Special for AOC
+*.input
+*.output

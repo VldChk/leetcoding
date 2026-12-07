@@ -1,3 +1,23 @@
+"""
+Codeforces 2290D - Letters Down  (Round 1134, Div. 4, virtual)
+https://codeforces.com/contest/2290/problem/D
+
+One operation picks a letter other than 'a' and turns ALL its occurrences into
+the previous letter. Find the fewest operations that make s a palindrome.
+n <= 2*10^5.
+
+Samples:
+  abca -> 1     abdc -> 3     racecar -> 0     cbad -> 2     zaza -> 25
+
+Solution idea:
+  Making letters u < v equal needs every step between u and v, and one
+  operation provides one step. So merge the ranges [u, v] of all mismatched
+  mirror pairs and add up their lengths. At most 13 disjoint ranges exist, so
+  O(n) time and O(1) space.
+"""
+import sys
+
+
 def solve(n: int, s: str) -> int:
     intervals = []
 
@@ -23,9 +43,19 @@ def solve(n: int, s: str) -> int:
     return res
 
 
+def main(data: str) -> None:
+    it = iter(data.split())
+    for _ in range(int(next(it))):
+        n = int(next(it))
+        print(solve(n, next(it)))
+
+
 if __name__ == '__main__':
-    t = int(input().strip())
-    for _ in range(t):
-        n = int(input().strip())
-        s = input().strip()
-        print(solve(n, s))
+    _data = '' if sys.stdin.isatty() else sys.stdin.read()
+    if _data.strip():
+        main(_data)
+    else:
+        # Official samples
+        for s, want in (("abca", 1), ("abdc", 3), ("racecar", 0), ("cbad", 2), ("zaza", 25)):
+            assert solve(len(s), s) == want
+        print("2290d.py: all tests passed")

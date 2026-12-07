@@ -83,7 +83,7 @@ practice files; see `CLAUDE.md` for that.
 | bst              |    0 |      1 |    0 |     1 |
 | c++              |    2 |      1 |    0 |     3 |
 | codechef         |    — |      — |    — |     5 |
-| codeforces       |    — |      — |    — |    71 |
+| codeforces       |    — |      — |    — |    87 |
 | design           |    1 |     12 |    3 |    16 |
 | dp               |    1 |      9 |    2 |    12 |
 | graphs           |    0 |      1 |    1 |     2 |
@@ -95,13 +95,13 @@ practice files; see `CLAUDE.md` for that.
 | strings          |    5 |     15 |    1 |    21 |
 | trees            |    2 |      1 |    0 |     3 |
 | two_pointets     |    5 |     13 |    1 |    19 |
-| **TOTAL**        | **27** | **87** | **12** | **202** |
+| **TOTAL**        | **27** | **87** | **12** | **218** |
 
-- 202 solution files covering 195 distinct problems (6 problems have an
+- 218 solution files covering 211 distinct problems (6 problems have an
   alternate solution under a different name — usually a faster/cleaner
   re-derivation: LC 1, LC 15, LC 146, LC 238, LC 1208, CF 2233B; LC 146
   has three variants — two Python and one C++).
-- 124 LeetCode, 2 HackerRank, 71 Codeforces, 5 CodeChef.
+- 124 LeetCode, 2 HackerRank, 87 Codeforces, 5 CodeChef.
 - HackerRank entries are listed as "Medium" for stats purposes
   (HackerRank uses its own tagging; both included here are listed
   Medium on the platform).
@@ -203,8 +203,10 @@ Reached **Pupil** (1200+) at Round 1117 and **Specialist** (1400+) at Round 1132
 - CF 1454D — [Number into Sequence](https://codeforces.com/problemset/problem/1454/D) — `codeforces/unrated/1454d.py`
 - CF 1497B — [M-arrays](https://codeforces.com/problemset/problem/1497/B) — `codeforces/unrated/1497b.py`
 - CF 1512C — [A-B Palindrome](https://codeforces.com/problemset/problem/1512/C) — `codeforces/unrated/1512C.py`
+- CF 1514C — [Product 1 Modulo N](https://codeforces.com/problemset/problem/1514/C) — `codeforces/unrated/1514c.py`
 - CF 1539C — [Stable Groups](https://codeforces.com/problemset/problem/1539/C) — `codeforces/unrated/1539c.py`
 - CF 1593D1 — [All are Same](https://codeforces.com/problemset/problem/1593/D1) — `codeforces/unrated/1593d_1.py`
+- CF 1594B — [Special Numbers](https://codeforces.com/problemset/problem/1594/B) — `codeforces/unrated/1594b.py`
 - CF 1618C — [Paint the Array](https://codeforces.com/problemset/problem/1618/C) — `codeforces/unrated/1618c.py`
 - CF 1703E — [Mirror Grid](https://codeforces.com/problemset/problem/1703/E) — `codeforces/unrated/1703e.py`
 - CF 2143B — [Discounts](https://codeforces.com/problemset/problem/2143/B) — `codeforces/unrated/2143b.py`
@@ -262,6 +264,20 @@ Reached **Pupil** (1200+) at Round 1117 and **Specialist** (1400+) at Round 1132
 - CF 2284B — [Introduction to the Niche Internet](https://codeforces.com/contest/2284/problem/B) (Round 1132, Div. 2) — `codeforces/1132_div2/2284b.py`
 - CF 2284C1 — [Disgusting + GCD (Constructive Version)](https://codeforces.com/contest/2284/problem/C1) (Round 1132, Div. 2) — `codeforces/1132_div2/2284c_1.py`
 - CF 2284C2 — [Disgusting + GCD (Checker Version)](https://codeforces.com/contest/2284/problem/C2) (Round 1132, Div. 2) — `codeforces/1132_div2/2284c_2.py`
+- CF 2289A — [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) (Round 1137, Div. 2) — `codeforces/1137_div2/2289a.py`
+- CF 2289B — [Problem from Chebarkul](https://codeforces.com/contest/2289/problem/B) (Round 1137, Div. 2) — `codeforces/1137_div2/2289b.py`
+- CF 2289C — [Problem from Ust-Katav](https://codeforces.com/contest/2289/problem/C) (Round 1137, Div. 2) — `codeforces/1137_div2/2289c.py`
+- CF 2290A — [Three Piles](https://codeforces.com/contest/2290/problem/A) (Round 1134, Div. 4, virtual) — `codeforces/unrated/1134_div4/2290a.py`
+- CF 2290B — [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) (Round 1134, Div. 4, virtual) — `codeforces/unrated/1134_div4/2290b.py`
+- CF 2290C — [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) (Round 1134, Div. 4, virtual) — `codeforces/unrated/1134_div4/2290c.py`
+- CF 2290D — [Letters Down](https://codeforces.com/contest/2290/problem/D) (Round 1134, Div. 4, virtual) — `codeforces/unrated/1134_div4/2290d.py`
+- CF 2290E — [Avalanche](https://codeforces.com/contest/2290/problem/E) (Round 1134, Div. 4, virtual) — `codeforces/unrated/1134_div4/2290e.py`
+- CF 2290F — [Value Counters](https://codeforces.com/contest/2290/problem/F) (Round 1134, Div. 4, virtual, upsolved) — `codeforces/unrated/1134_div4/2290f.py`
+- CF 2290G1 — [Lakeside Trail (Easy Version)](https://codeforces.com/contest/2290/problem/G1) (Round 1134, Div. 4, virtual) — `codeforces/unrated/1134_div4/2290g_1.py`
+- CF 2294A — [Domino String](https://codeforces.com/contest/2294/problem/A) (Round 1139, Div. 2) — `codeforces/1139_div2/2294a.py`
+- CF 2294B — [Koshary II](https://codeforces.com/contest/2294/problem/B) (Round 1139, Div. 2) — `codeforces/1139_div2/2294b.py`
+- CF 2294C — [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) (Round 1139, Div. 2) — `codeforces/1139_div2/2294c.py`
+- CF 2294D — [Drama](https://codeforces.com/contest/2294/problem/D) (Round 1139, Div. 2) — `codeforces/1139_div2/2294d.py`
 
 ### Design
 

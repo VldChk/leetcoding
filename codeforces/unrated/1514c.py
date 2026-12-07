@@ -1,4 +1,21 @@
-from math import gcd, prod
+"""
+Codeforces 1514C - Product 1 Modulo N  (Round 716, Div. 2)  [rating 1600]
+https://codeforces.com/problemset/problem/1514/C
+
+Find the longest subsequence of [1, 2, ..., n-1] whose product is 1 modulo n.
+Print its length and its elements in increasing order. 2 <= n <= 10^5.
+
+Samples (any longest answer is accepted):
+  5 -> 3 elements: 1 2 3
+  8 -> 4 elements: 1 3 5 7
+
+Solution idea:
+  Only numbers coprime to n can take part. Their product P is itself coprime
+  to n, so if P != 1, dropping the element P leaves product 1. P is computed
+  by multiplying neighbours pairwise. O(n log n) for the gcds, O(n) space.
+"""
+import sys
+from math import gcd
 
 def solve(n: int) -> tuple[int, list[int]]:
     res_list = [i for i in range(1, n) if gcd(i, n) == 1]
@@ -29,8 +46,24 @@ def solve(n: int) -> tuple[int, list[int]]:
     return res_value, res_list
 
 
-if __name__ == '__main__':
-    n = int(input().strip())
-    c, r = solve(n)
+def main(data: str) -> None:
+    c, r = solve(int(data))
     print(c)
     print(*r)
+
+
+if __name__ == '__main__':
+    _data = '' if sys.stdin.isatty() else sys.stdin.read()
+    if _data.strip():
+        main(_data)
+    else:
+        # Official samples; any longest subsequence is accepted
+        for n, want in ((5, 3), (8, 4)):
+            count, seq = solve(n)
+            assert count == want == len(seq) and seq == sorted(set(seq))
+            product = 1
+            for x in seq:
+                assert 0 < x < n
+                product = product * x % n
+            assert product == 1
+        print("1514c.py: all tests passed")

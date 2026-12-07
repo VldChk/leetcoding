@@ -1,7 +1,7 @@
 # leetcoding
 
 A personal grind log of competitive-programming and interview-prep solutions
-— mostly LeetCode, plus a sprinkling of HackerRank and Codeforces.
+— mostly LeetCode, plus a sprinkling of HackerRank, Codeforces and CodeChef.
 
 ## Ground rules
 
@@ -38,9 +38,9 @@ Each task lives in its own self-contained file under a topic directory
    asserts taken from the problem's own published sample cases, so you
    can run a single file and immediately see "all tests passed".
 
-HackerRank files (`hr_*.py`) and Codeforces files (`codeforces/**/*.py`)
-keep the platform-specific I/O harness (stdin/`OUTPUT_PATH`) intact. The
-newer Codeforces files read stdin once and branch on it, so running the
+HackerRank files (`hr_*.py`), Codeforces files (`codeforces/**/*.py`) and
+CodeChef files (`codechef/**/*.py`) keep the platform-specific I/O harness (stdin/`OUTPUT_PATH`) intact. The
+newer Codeforces and CodeChef files read stdin once and branch on it, so running the
 file bare executes the asserts and exits 0, while piping the judge input
 in runs `main()` with clean stdout:
 
@@ -78,10 +78,11 @@ practice files; see `CLAUDE.md` for that.
 
 | Topic            | Easy | Medium | Hard | Total |
 |------------------|-----:|-------:|-----:|------:|
-| arrays           |    5 |     20 |    1 |    26 |
+| arrays           |    6 |     21 |    1 |    28 |
 | backtrace        |    0 |      1 |    0 |     1 |
 | bst              |    0 |      1 |    0 |     1 |
 | c++              |    2 |      1 |    0 |     3 |
+| codechef         |    — |      — |    — |     5 |
 | codeforces       |    — |      — |    — |    71 |
 | design           |    1 |     12 |    3 |    16 |
 | dp               |    1 |      9 |    2 |    12 |
@@ -94,19 +95,18 @@ practice files; see `CLAUDE.md` for that.
 | strings          |    5 |     15 |    1 |    21 |
 | trees            |    2 |      1 |    0 |     3 |
 | two_pointets     |    5 |     13 |    1 |    19 |
-| **TOTAL**        | **26** | **86** | **12** | **195** |
+| **TOTAL**        | **27** | **87** | **12** | **202** |
 
-- 195 solution files covering 188 distinct problems (6 problems have an
+- 202 solution files covering 195 distinct problems (6 problems have an
   alternate solution under a different name — usually a faster/cleaner
   re-derivation: LC 1, LC 15, LC 146, LC 238, LC 1208, CF 2233B; LC 146
   has three variants — two Python and one C++).
-- 122 LeetCode, 2 HackerRank, 71 Codeforces.
+- 124 LeetCode, 2 HackerRank, 71 Codeforces, 5 CodeChef.
 - HackerRank entries are listed as "Medium" for stats purposes
   (HackerRank uses its own tagging; both included here are listed
   Medium on the platform).
-- Codeforces problems do not have a fixed difficulty label, only a
-  per-round letter, so they are excluded from the difficulty
-  distribution.
+- Codeforces and CodeChef problems do not have a fixed difficulty label,
+  so they are excluded from the difficulty distribution.
 
 ## Codeforces contest record
 
@@ -117,6 +117,8 @@ docstring.
 
 | #  | Round                                               | Date       | Rank  | Solved | Δ rating | Rating after |
 |---:|-----------------------------------------------------|------------|------:|-------:|---------:|-------------:|
+| 16 | Round 1139 (Div. 2)                                 | 2026-12-05 |   991 |      4 |      +77 |         1468 |
+| 15 | Round 1137 (Div. 2)                                 | 2026-11-22 |  2271 |      3 |      −54 |         1391 |
 | 14 | Round 1132 (Div. 2)                                 | 2026-11-06 |  1339 |      5 |      +61 |         1445 |
 | 13 | Educational Round 196 (rated Div. 2)                | 2026-11-04 |  1834 |      4 |      +51 |         1384 |
 | 12 | Round 1130 (Div. 2)                                 | 2026-10-26 |  3469 |      3 |      −10 |         1333 |
@@ -163,6 +165,8 @@ Reached **Pupil** (1200+) at Round 1117 and **Specialist** (1400+) at Round 1132
 - LC 2365 — [Task Scheduler II](https://leetcode.com/problems/task-scheduler-ii/) (Medium) — `arrays/task_scheduler_2.py`
 - LC 2951 — [Find the Peaks](https://leetcode.com/problems/find-the-peaks/) (Easy) — `arrays/find_peaks.py`
 - LC 3496 — [Maximize Score After Pair Deletions](https://leetcode.com/problems/maximize-score-after-pair-deletions/) (Medium) — `arrays/maxing_score_after_deletions.py`
+- LC 4120 — [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) (Easy) — `arrays/count_dominant_elements.py`
+- LC 4121 — [Minimum Cost to Make All Array Elements Equal](https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal/) (Medium) — `arrays/min_cost_to_equal.py`
 
 ### Backtracking
 
@@ -177,6 +181,14 @@ Reached **Pupil** (1200+) at Round 1117 and **Specialist** (1400+) at Round 1132
 - LC 35 — [Search Insert Position](https://leetcode.com/problems/search-insert-position/) (Easy) — `c++/binary/search_insert_index.cpp`
 - LC 69 — [Sqrt(x)](https://leetcode.com/problems/sqrtx/) (Easy) — `c++/generic/sqrt.cpp`
 - LC 146 — [LRU Cache](https://leetcode.com/problems/lru-cache/) (Medium) — `c++/design/lru_cache.cpp`
+
+### CodeChef
+
+- CC CHDATA — [Cheaper Plan](https://www.codechef.com/DSAMONDAY032/problems/CHDATA) (Monday Munch, DSA Challenge 032) — `codechef/DSAMONDAY032/1_CHDATA.py`
+- CC GEVILY19 — [Pen Switch](https://www.codechef.com/DSAMONDAY032/problems/GEVILY19) (Monday Munch, DSA Challenge 032) — `codechef/DSAMONDAY032/2_GEVILY.py`
+- CC DEDET — [Delivery Detour](https://www.codechef.com/DSAMONDAY032/problems/DEDET) (Monday Munch, DSA Challenge 032) — `codechef/DSAMONDAY032/3_DEDET.py`
+- CC STSUM — [Subtree Sum](https://www.codechef.com/DSAMONDAY032/problems/STSUM) (Monday Munch, DSA Challenge 032) — `codechef/DSAMONDAY032/4_STSUM.py`
+- CC RSTRR — [Rearrange the String](https://www.codechef.com/DSAMONDAY032/problems/RSTRR) (Monday Munch, DSA Challenge 032) — `codechef/DSAMONDAY032/5_RSTRR.py`
 
 ### Codeforces
 

@@ -19,7 +19,7 @@ def backspace(s: int) -> int:
     else:
         return s // 10
 
-    
+
 def replace(s: int, old: str, new: str) -> int:
     return int(str(s).replace(old, new))
 
@@ -51,6 +51,7 @@ def make_command(token: str) -> Callable[[int], int]:
 
 def solve_part_one(commands: list[Callable[[int], int]]) -> int:
     mem = set()
+
     def _dfs(current: int, layer: int) -> int:
         res = 0
         for command in commands:
@@ -61,9 +62,9 @@ def solve_part_one(commands: list[Callable[[int], int]]) -> int:
                 res += tick
                 mem.add(tick)
             if layer < 3:
-                res += _dfs(tick, layer + 1) 
+                res += _dfs(tick, layer + 1)
         return res
-        
+
     return _dfs(0, 1)
 
 
@@ -84,19 +85,18 @@ def solve_part_two(commands: list[Callable[[int], int]]) -> int:
                     continue
                 layer.append(tick)
         queue.extend(layer)
-        
+
     while queue:
         _bfs()
     return sum(seen)
 
 
-if __name__ == '__main__':
-    with open('day5.input', 'r') as f:
+if __name__ == "__main__":
+    with open("day5.input", "r") as f:
         line = f.readline().strip()
         commands = [make_command(word[1:-1]) for word in line.split()]
     part_one = solve_part_one(commands)
     part_two = solve_part_two(commands)
-    with open('day5.output', 'w') as f:
+    with open("day5.output", "w") as f:
         f.write(f"{part_one}\n")
         f.write(f"{part_two}\n")
-

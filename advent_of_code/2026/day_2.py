@@ -3,6 +3,7 @@ from collections import Counter
 # maybe it is mine only, idk
 PATTERN = "roygbv"
 
+
 def solve_part1(data: str) -> int:
     res = 0
     for ch in data:

@@ -1,5 +1,25 @@
+"""
+CodeChef STSUM - Subtree Sum  (Monday Munch, DSA Challenge 032)
+https://www.codechef.com/DSAMONDAY032/problems/STSUM
+
+A tree with N nodes labelled 1..N is rooted at node 1. For every node print
+the sum of the labels in its subtree. N <= 10^5.
+
+Samples:
+  N=7, edges 1-2 1-4 2-5 2-3 2-6 4-7 -> 28 16 3 11 5 6 7
+  N=4, path 1-2-3-4                  -> 10 9 7 4
+  N=1                                -> 1
+
+Solution idea:
+  BFS from the root builds the child lists layer by layer. Sums are then
+  taken from the deepest layer up and memoised, so every child is already
+  known and the recursion never goes deep. O(N log N) time (for sorting the
+  labels), O(N) space.
+"""
+import io
+import sys
+from contextlib import redirect_stdout
 from dataclasses import dataclass, field
-from functools import cache
 
 @dataclass(slots=True)
 class TreeNode:
@@ -59,17 +79,28 @@ def solve(n: int, nodes: list[tuple[int, int]]) -> list[int]:
     return [stsum_map[node] for node in all_nodes]
 
 
-def main() -> None:
-    n = int(input().strip())
+def main(data: str) -> None:
+    values = list(map(int, data.split()))
+    n = values[0]
     if n == 1:
         print("1")
         return
-    nodes = []
-    for _ in range(n-1):
-        nodes.append(tuple(map(int, input().strip().split())))
+    nodes = [(values[2 * i + 1], values[2 * i + 2]) for i in range(n - 1)]
 
     print(*solve(n, nodes))
 
 
 if __name__ == '__main__':
-    main()
+    _data = '' if sys.stdin.isatty() else sys.stdin.read()
+    if _data.strip():
+        main(_data)
+    else:
+        # Official samples
+        assert solve(7, [(1, 2), (1, 4), (2, 5), (2, 3), (2, 6), (4, 7)]) == [28, 16, 3, 11, 5, 6, 7]
+        assert solve(4, [(1, 2), (2, 3), (3, 4)]) == [10, 9, 7, 4]
+        # N=1 is answered by main() itself
+        out = io.StringIO()
+        with redirect_stdout(out):
+            main("1\n")
+        assert out.getvalue() == "1\n"
+        print("4_STSUM.py: all tests passed")

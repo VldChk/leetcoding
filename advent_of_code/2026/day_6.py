@@ -1,10 +1,11 @@
 from dataclasses import dataclass, field
 
+
 @dataclass(slots=True)
 class Node:
     value: int
-    connections: list['Node'] = field(default_factory=list)
-    
+    connections: list["Node"] = field(default_factory=list)
+
     @property
     def degree(self) -> int:
         return len(self.connections)
@@ -24,9 +25,9 @@ class Node:
 def process_input(data: list[str]) -> dict[int, Node]:
     nodes = {}
     for line in data:
-        node, connections = line.split('-')
+        node, connections = line.split("-")
         node = int(node)
-        connections = [int(x) for x in connections.split(',')]
+        connections = [int(x) for x in connections.split(",")]
         if node not in nodes:
             nodes[node] = Node(value=node)
         for conn in connections:
@@ -46,8 +47,16 @@ def _compute_borders(corner: Node) -> tuple[list[list[Node]], list[Node]]:
         borders[0].append(one_direction)
         borders[1].append(second_direction)
 
-        candidates_one = [i for i in one_direction.connections if i.degree == 3 and i != one_direction and i not in borders[0]]
-        candidates_second = [i for i in second_direction.connections if i.degree == 3 and i != second_direction and i not in borders[1]]
+        candidates_one = [
+            i
+            for i in one_direction.connections
+            if i.degree == 3 and i != one_direction and i not in borders[0]
+        ]
+        candidates_second = [
+            i
+            for i in second_direction.connections
+            if i.degree == 3 and i != second_direction and i not in borders[1]
+        ]
 
         if not candidates_one or not candidates_second:
             corner_one = [i for i in one_direction.connections if i.degree == 2 and i != corner]
@@ -87,7 +96,7 @@ def solve_part_one_find_centric_node(nodes: dict[int, Node]) -> Node:
     # print(f"Borders: {borders}")
     # print(f"Length of borders: {[len(b) for b in borders]}")
 
-    middle_nodes = [b[len(b)//2] for b in borders if b]
+    middle_nodes = [b[len(b) // 2] for b in borders if b]
     # print(f"Middle nodes: {middle_nodes}")
 
     nodes_to_ignore = set()
@@ -112,7 +121,7 @@ def solve_part_one_find_centric_node(nodes: dict[int, Node]) -> Node:
                 else:
                     candidates.append(neighbor)
             nodes_to_ignore.add(node)
-        
+
         middle_nodes = candidates.copy()
 
     # print(f"Final middle nodes: {middle_nodes}")
@@ -139,8 +148,11 @@ def _coordinates_from_bottom_row(bottom_row: list[Node]) -> dict[int, tuple[int,
     return coordinates
 
 
-def part_two(nodes: dict[int, Node], target: int = 2026,
-             known_coordinates: dict[int, tuple[int, int]] | None = None) -> tuple[int, int]:
+def part_two(
+    nodes: dict[int, Node],
+    target: int = 2026,
+    known_coordinates: dict[int, tuple[int, int]] | None = None,
+) -> tuple[int, int]:
     if known_coordinates is None:
         known_coordinates = {1: (47, 30), 2: (29, 59), 3: (56, 35)}
 
@@ -172,9 +184,9 @@ def part_two(nodes: dict[int, Node], target: int = 2026,
     raise ValueError("No corner and bottom edge matched all three lights")
 
 
-if __name__ == '__main__':
-    with open('day6.input', 'r') as f:
-        data = [x.strip() for x in f.read().strip().split('\n')]
+if __name__ == "__main__":
+    with open("day6.input", "r") as f:
+        data = [x.strip() for x in f.read().strip().split("\n")]
     nodes = process_input(data)
 
     print(f"Count of nodes: {len(nodes)}")
@@ -195,7 +207,7 @@ if __name__ == '__main__':
 
     centric_node = solve_part_one_find_centric_node(nodes)
 
-    # For the second part we first need to detect orientation 
+    # For the second part we first need to detect orientation
     # For this we run multiple scans, bruteforcing each possible corner as bottom left (0,0)
     # Plus we have for each corder two possible orientations to consider
     # We compute coordinates of Node(1), Node(2), Node(3), then we compute offset and we verify if it matches known coordinates
@@ -203,6 +215,6 @@ if __name__ == '__main__':
     x, y = part_two(nodes)
     print(f"Coordinates of light 2026: {x},{y}")
 
-    with open('day6.output', 'w') as f:
+    with open("day6.output", "w") as f:
         f.write(f"centric node: {centric_node}\n")
         f.write(f"Coordinates of light 2026: {x},{y}\n")

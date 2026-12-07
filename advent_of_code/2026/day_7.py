@@ -139,6 +139,11 @@ def solve_part_one(utils: LocationUtils, target_label: str = "SHOVEL") -> tuple[
 
 
 def solve_part_two(utils: LocationUtils, target_label: str = "X") -> tuple[int, int]:
+    """
+    Meh, I don't like linear programming, and all symbolic systems are not an easy for me
+    But looks like here it is the best case. 
+    I am lucky that input is small enough to bruteforce the solution
+    """
     unknowns = []
     for point in utils.symbolic_vars.values():
         unknowns.extend(point)

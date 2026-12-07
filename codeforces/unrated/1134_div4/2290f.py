@@ -22,14 +22,15 @@ Solution idea:
   O(n) time and space.
 """
 import sys
+from typing import Union
 
 
-def solve(n: int, a: list) -> list[int]:
+def solve(n: int, a: list[int]) -> list[Union[int, None]]:
 
     if sum(a) != 0:
         return [-1]
 
-    res = [None] * (n+1)
+    res: list[Union[int, None]] = [None] * (n+1)
 
     for i, x in enumerate(a, start=1):
         idx = n + 1 + x - i

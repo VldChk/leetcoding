@@ -115,6 +115,7 @@ dmypy.json
 *.json
 *.html
 *.md
+!README.md
 .vscode
 .misc
 

@@ -300,11 +300,14 @@ def solve_part_two(blocks: list[Block]) -> int:
 
 
 if __name__ == "__main__":
-    with open("/home/vldvhk/Documents/leetcoding/advent_of_code/2026/day10.input", "r") as f:
+    with open("day10.input", "r") as f:
         blocks = [[x.strip() for x in block.split("\n")] for block in f.read().strip().split("\n\n")]
 
     blocks = [Block(block) for block in blocks]
     part_one_result = solve_part_one(blocks)
-    print(part_one_result)
+    # print(part_one_result)
     part_two_result = solve_part_two(blocks)
-    print(part_two_result)
+    # print(part_two_result)
+    with open("day10.output", "w") as f:
+        f.write(f"{part_one_result}\n")
+        f.write(f"{part_two_result}\n")
